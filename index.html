@@ -9,9 +9,9 @@
 @media(max-width:570px){nav a:first-child{display:none}header{gap:6px;padding:16px 0}.brand{font-size:18px;gap:6px}svg{width:27px}nav{font-size:14px}nav a{padding:12px 0}h1{font-size:clamp(42px,11.9vw,60px);margin:18px 0}.eyebrow,small{font-size:11px}.panel{padding:22px}.intro{padding:35px 0}.panel h2{font-size:29px}footer{font-size:12px}.about{gap:20px}article{grid-template-columns:25px 1fr}p{font-size:16px}}
 
 #inquiry{border-top:1px solid #bbc3b7;padding:42px 0;display:grid;grid-template-columns:42% 1fr;gap:5%}#inquiry h2{font-size:clamp(36px,4vw,54px)}form{min-width:0}form label{display:block;font-size:15px;margin-bottom:14px}form input:not([type=checkbox]),form textarea{display:block;width:100%;padding:12px;margin-top:4px;font:16px/1.5 Arial,sans-serif;color:inherit;background:#fffefa;border:1px solid #829389;border-radius:4px}form textarea{resize:vertical}form .cta{margin:0;font:inherit;cursor:pointer;border:none}form :disabled{opacity:.65}form input[type=checkbox]{accent-color:#193e32;width:18px;height:18px;vertical-align:middle}#result{margin:12px 0}#inquiry a{overflow-wrap:anywhere}@media(max-width:880px){#inquiry{display:block}form{margin-top:24px}}
-</style></head>
+form select{background:#fffefa;color:inherit;margin-top:4px;min-width:0;max-width:100%}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#inquiry{grid-template-columns:42% minmax(0,1fr)}@media(max-width:800px){#inquiry{display:block}#intake{margin-top:24px}}@media(max-width:430px){.pair{display:block}}</style></head>
 <body id="top"><header><a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M1 2h34l-7 7H1zm0 11h24l-7 7H1zm0 11h14L5 34H1z"/></svg>Fieldform Systems</a><nav><a href="#services">Services</a><a href="#inquiry">Contact ↗</a></nav></header>
-<main><section class="intro"><div><div class="eyebrow">Business automation · San Francisco</div><h1>Every inquiry<br>gets a <em>next step.</em></h1><p>I help service businesses turn website requests into assigned work, so your team knows who to call, when to follow up and which jobs you won.</p><a class="cta" href="https://meetings-na2.hubspot.com/trevar">Book a free consultation <span aria-hidden="true">↗</span></a><p style="font-size:15px;margin-top:12px">30 minutes · Tuesdays and Thursdays, 10 a.m.–noon Pacific.<br>I’ll email you the meeting link after you book.</p></div>
+<main><section class="intro"><div><div class="eyebrow">Business automation · San Francisco</div><h1>Every inquiry<br>gets a <em>next step.</em></h1><p>I help service businesses turn website requests into assigned work, so your team knows who to call, when to follow up and which jobs you won.</p><a class="cta" href="#inquiry">Request a free consultation <span aria-hidden="true">↗</span></a><p style="font-size:15px;margin-top:12px">30 minutes · Tuesdays and Thursdays, 10 a.m.–noon Pacific.<br>Send your details first, then choose a time or request a callback.</p></div>
 <div class="panel"><small>Interactive example &nbsp; / &nbsp; Landscaping</small><h2>Who gets the lead?</h2><p>Change the request to see how the team responds. This example stays in your browser.</p>
 <label for="request">Sample inquiry</label><select id="request"><option>Patio estimate · In service area</option><option>Patio estimate · Outside service area</option><option>Returning customer · Repair</option></select>
 <ol aria-live="polite" aria-atomic="true"><li>Capture the request<span id="capture">Website form · New patio in Walnut Creek</span></li><li id="route">Assign to the estimator<span>New opportunity · Site visit requested</span></li><li id="task">Create a follow-up task<span>Call to confirm the visit and property access.</span></li></ol></div></section>
@@ -19,23 +19,33 @@
 <article><span class="num">01</span><h3>Lead capture &amp; routing</h3><p>Ask the right questions up front. Route requests by location, job type or budget, then notify the person responsible for the reply.</p></article>
 <article><span class="num">02</span><h3>CRM setup &amp; automation</h3><p>Bring contacts and estimates into one place. Set reminders for open quotes and track which lead sources turn into booked work.</p></article>
 <article><span class="num">03</span><h3>Software selection &amp; rollout</h3><p>Check what your existing tools can do before buying anything new. I compare costs, move your data, connect the tools and train your team.</p></article></section>
-<section id="inquiry"><div><div class="eyebrow">Project inquiries</div><h2>What’s slowing<br>your team down?</h2><p>Tell me where work gets stuck and what software you use. I’ll reply by email. Please leave out passwords and customer details.</p><p style="margin-top:18px">Prefer email? <a href="mailto:fieldformsystems@gmail.com">fieldformsystems@gmail.com</a></p></div>
-<form id="intake" method="post" action="https://api.hsforms.com/submissions/v3/integration/submit/248573162/566e6a9c-3729-4999-bea4-279d934fe062">
-<label>First name<input name="firstname" autocomplete="given-name" required maxlength="70" pattern=".*\S.*"></label>
+<section id="inquiry"><div><div class="eyebrow">Project inquiries</div><h2>What’s slowing<br>your team down?</h2><p>Tell me where work gets stuck and what software you use. Choose how you’d like to hear back. I’ll confirm by email. Please leave out passwords and customer details.</p><p style="margin-top:18px">Prefer email? <a href="mailto:fieldformsystems@gmail.com">fieldformsystems@gmail.com</a></p></div>
+<form id="intake" method="post" action="https://api.hsforms.com/submissions/v3/integration/submit/248573162/00e9cee9-3040-4acb-89d8-591cf77a2f84">
+<div class="pair"><label>First name<input name="firstname" autocomplete="given-name" required maxlength="70" pattern=".*\S.*"></label>
+<label>Last name<input name="lastname" autocomplete="family-name" required maxlength="70" pattern=".*\S.*"></label></div>
+<label>Business name<input name="company" required autocomplete="organization" maxlength="150" pattern=".*\S.*"></label>
 <label>Email<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
-<label>What would you like to improve?<textarea name="message" rows="4" required minlength="8" maxlength="1500"></textarea></label>
-<label><input type="checkbox" required id="permission"> I agree that Fieldform Systems can store these details in HubSpot and email me about this inquiry.</label>
-<button class="cta" disabled>Send inquiry ↗</button><p id="result" role="status" aria-live="polite"></p><noscript>Please email me directly instead.</noscript>
+<label>Phone number<input type="tel" name="phone" autocomplete="tel" required maxlength="30" placeholder="(415) 555-0123"></label>
+<label>Preferred contact method<select name="preferred_contact_method" required><option value="">Choose one</option><option>Phone call</option><option>Email</option><option>Google Meet</option><option>In person (Bay Area)</option></select></label>
+<label>What do you need help with?<select name="fieldform_service" required><option value="">Choose one</option><option>Lead capture &amp; automation</option><option>CRM setup &amp; automation</option><option>Software selection &amp; implementation</option><option>Reporting &amp; business intelligence</option><option>Not sure yet</option></select></label>
+<label>Business website (optional)<input name="website" inputmode="url" autocomplete="url" maxlength="255" placeholder="example.com"></label>
+<label>Additional details (optional)<textarea name="message" rows="3" maxlength="1500"></textarea></label>
+<label><input type="checkbox" required id="permission"> I agree that Fieldform Systems can store these details in HubSpot, email me a confirmation and follow up about this inquiry by email or phone according to my preference.</label>
+<button class="cta" disabled>Send inquiry &amp; see times ↗</button><p id="result" role="status" aria-live="polite"></p><div hidden id="book"><a class="cta" href="https://meetings-na2.hubspot.com/trevar">Choose a consultation time ↗</a><p>Booking is optional. For a callback or an in-person visit, I’ll follow up directly.</p></div><noscript>Please email me directly instead.</noscript>
 </form></section>
 <script>
 const intake=document.getElementById('intake'), result=document.getElementById('result'), send=intake.querySelector('button');send.disabled=false;
+intake.addEventListener('input',()=>{if(!send.disabled)result.textContent=''});
 intake.addEventListener('submit',async e=>{
  e.preventDefault();if(send.disabled)return;
- const fields=Array.from(new FormData(intake),([name,value])=>({objectTypeId:'0-1',name,value:value.trim()}));
- if(fields.some(f=>!f.value)||fields[2].value.length<8){result.textContent='Please tell me a little more about your project.';return}
+ const data=new FormData(intake),digits=data.get('phone').replace(/\D/g,'');
+ if(!/^\+?[\d ().-]+$/.test(data.get('phone').trim())||digits.length<10||digits.length>15){result.textContent='Enter a phone number with area code (10–15 digits).';intake.elements.phone.focus();return}
+ if(!/^[a-z0-9._%+'-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(data.get('email').trim())){result.textContent='Enter a complete email address.';intake.elements.email.focus();return}
+ const site=data.get('website').trim();if(site){try{const u=new URL(/^https?:\/\//i.test(site)?site:'https://'+site);if(!u.hostname.includes('.')||u.username||u.password)throw Error();data.set('website',u.href)}catch{result.textContent='Enter a website like example.com.';return}}
+ const fields=Array.from(data,([name,value])=>({objectTypeId:'0-1',name,value:value.trim()})).filter(f=>f.value);
  send.disabled=true;result.textContent='Sending…';const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),18000);
  try{const response=await fetch(intake.action,{method:'POST',signal:controller.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify({fields,context:{pageUri:location.origin+location.pathname,pageName:'Fieldform Systems | Project inquiry'},legalConsentOptions:{consent:{consentToProcess:true,text:document.getElementById('permission').parentElement.textContent.trim(),communications:[]}}})});
- if(!response.ok)throw Error();intake.reset();send.textContent='Inquiry sent';result.textContent='Thanks! I received your inquiry and will reply by email.';
+ if(!response.ok)throw Error();intake.reset();for(const el of intake.querySelectorAll("label,.pair"))el.style.display="none";send.hidden=true;send.style.display='none';document.getElementById('book').hidden=false;result.textContent='Thanks! I received your inquiry. Watch for a confirmation email.';document.getElementById('book').scrollIntoView({block:"center"});
  }catch{result.textContent='I couldn’t confirm receipt. Please email fieldformsystems@gmail.com if needed. Your text is still here.';send.disabled=false}finally{clearTimeout(timer)}
 });
 </script>
